@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contactos</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="shortcut icon" href="https://images.squarespace-cdn.com/content/v1/530e6f89e4b0f62bb1b853af/1398958611618-LT9PMYG68GPC86O6XT51/favicon.ico?format=100w" type="image/x-icon">
+    <link rel="stylesheet" href="css/all.min.css">
+    <style>
+        .t1{
+            display: grid;
+            place-items: center;
+            grid-template-areas: "tabla tabla for"
+                                "tabla1 tabla1 for"
+                                "img img for"
+                                "inf inf inf";
+            grid-template-columns: 1fr 1fr 1fr;
+            grid: 10px;
+        }
+        .tabla{
+            grid-area: tabla;
+        }
+        .tabla1{
+            grid-area: tabla1;
+        }
+        .formulario{
+            padding-right: 30px;
+            grid-area: for;
+        }
+        .img1{
+            border: 1px solid orange;
+            grid-area: img;
+            background: white;
+        }
+        .img1 img{
+            padding: 10px;
+        }
+        .map{
+            padding: 10px;
+            grid-area: inf;
+        }
+        .btn{
+            width: 100%;
+            height: 100%;
+            background: grey;
+            box-shadow: 3px 2px 5px black;
+            padding: 5px;
+            color: white;
+        }
+        .tabla1 th{
+            text-align: left;
+            
+        }
+        h3{
+            text-align: center;
+            color: rgb(110, 42, 42);
+        }
+        .redes{
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>    
+    <audio src="audio/creep - radio head.mp3" autoplay loop></audio>
+    <div id="cafe">
+        
+        <nav id="navegador">
+            <h1><a href="index.html">fifty coffees</a></h1>
+            <ul class="menu">
+                <li><a href="index.html"><i class="fa-regular fa-heart"></i> Inicio</a></li>
+                <li><a href="nosotros.html"><i class="fa-solid fa-users"></i> Nosotros</a></li>
+                <li><a href="blog.html"><i class="fa-solid fa-pencil"></i> blog</a></li>
+                <li><a href="galeria.html"><i class="fa-solid fa-image"></i> Galeria</a></li>
+                <li><a href="videos.html"><i class="fa-solid fa-video"></i> Videos</a></li>
+                <li id="caf"><a href="contactos.html"><i class="fa-solid fa-address-book"></i>contactos</a></li>
+            </ul>
+        </nav>
+        <div id="con">
+            <div class="t1">
+                <div class="tabla">             
+                    <br><h3>información de contacto</h3><br>
+                    <table>                    
+                    <tr>                        
+                        <th><strong>Dirección:</strong></th>
+                        <td>Jr. Carabaya 552-Lima Perú<br>Jr. Camaná 758-Lima Perú</td>
+                    </tr>
+                    <tr>
+                        <th><strong>Telefonos:</strong></th>
+                        <td>997 577 470|980 978 484|(01)<br>53355242</td>
+                    </tr>
+                    <tr>
+                        <th><strong>Email:</strong></th>
+                        <td>info@fíftycoffees.com</td>
+                    </tr>
+                    </table>
+                
+                    <table class="tabla1">
+                    <br><h3>Horario de Atención Precensial</h3><br>
+                    <tr>
+                        <th><strong>Area de ventas:</strong><br>De Lunes a Viernes de 8am a 6pm</th>
+                    </tr>
+                    </table>
+                </div>   
+                <div class="formulario">
+                    <h3>Dejanos tu Comentario</h3><br>
+                    <form action="get" name="formulario">
+                        <label>Nombre y Apellido</label><br>
+                        <input type="text" size="30" maxlength="20"><br><br>
+                        <label>Celular*</label><br>
+                        <input type="tel" name="Celular" placeholder="999 999 999" maxlength="9" size="9"><br><br>
+                        <label>Correo Electronico*</label>
+                        <input type="email" name="Correo" placeholder="nombre@dominio.com"><br><br>
+                        <label>RUC - Empresa (opcional)</label>
+                        <input type="number" name="RUC"><br><br>
+                        <label>Mensaje</label>
+                        <textarea name="men" id="men" rows="5" cols="33" placeholder="Detalla tu experiencia a continuación como punto de inicio"></textarea><br><br>
+                        <input class="btn" type="submit" value="ENVIAR">
+                    </form>
+                </div>
+                <div class="img1">
+                    <img src="img/cafe.jpg" alt="cafe" height="120px" width="200px">
+                </div>
+                <div class="map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.9181001508755!2d-77.03478949165724!3d-12.049155941891328!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c8b634d43951%3A0xf40af81fb4d29242!2sJir%C3%B3n%20Carabaya%20552%2C%20Lima%2015001!5e0!3m2!1ses!2spe!4v1762718953750!5m2!1ses!2spe" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                </div>
+            </div>         
+        </div>
+                  <ul class="redes">
+                <li><a href="https://x.com/fifty_coffees"><img src="img/gorjeo.png" alt=""></a></li>
+                <li><a href="https://web.facebook.com/lindsay.ratowsky"><img src="img/facebook.png" alt=""></a></li>
+                <li><a href="https://www.instagram.com/fifty_coffees/"><img src="img/instagram.png" alt=""></a></li>
+                <li><a href="https://www.tiktok.com/@fiftysixcoffee_eatery?is_from_webapp=1&sender_device=pc"><img src="img/tik-tok.png" alt=""></a></li>
+            </ul>            
+        </div>
+    </div>    
+</body>
+</html>

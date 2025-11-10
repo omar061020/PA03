@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosotros</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="shortcut icon" href="https://images.squarespace-cdn.com/content/v1/530e6f89e4b0f62bb1b853af/1398958611618-LT9PMYG68GPC86O6XT51/favicon.ico?format=100w" type="image/x-icon">
+    <link rel="stylesheet" href="css/all.min.css">
+    <style>
+        .contenedor{
+            display: grid;
+            grid-template-areas: "sup sup sup"
+                                "sub sub der"
+                                "lorem lorem der"
+                                "izq cen der"
+                                "inf inf inf";
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 10px;
+        } 
+        .nosotros{
+            color: white;
+            grid-area: sup;
+            background-color: rgb(16, 16, 66);
+        }
+        .sub{
+            grid-area: sub;
+        }
+        .lorem{
+            border-style: dotted none;
+            border-color: orange;
+            grid-area: lorem;
+        }
+        .img{
+            grid-area: izq;
+            box-shadow: 3px 3px 8px orange;
+        }
+        .img2{
+            grid-area: cen;
+            box-shadow: 3px 3px 8px orange;
+        }
+        .pista{
+            grid-area: der;
+        }
+        .copy{
+            grid-area: inf;
+            color: white;
+            background-color: rgb(16, 16, 66);
+        }
+        .redes{
+            padding-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    
+    <audio src="audio/creep - radio head.mp3" autoplay loop></audio>
+    <div id="cafe">
+        
+        <nav id="navegador">
+            <h1><a href="index.html">fifty coffees</a></h1>
+            <ul class="menu">
+                <li><a href="index.html"><i class="fa-regular fa-heart"></i> Inicio</a></li>
+                <li id="caf"><a href="nosotros.html"><i class="fa-solid fa-users"></i> Nosotros</a></li>
+                <li><a href="blog.html"><i class="fa-solid fa-pencil"></i> blog</a></li>
+                <li><a href="galeria.html"><i class="fa-solid fa-image"></i> Galeria</a></li>
+                <li><a href="videos.html"><i class="fa-solid fa-video"></i> Videos</a></li>
+                <li><a href="contactos.html"><i class="fa-solid fa-address-book"></i>Contactos</a></li>
+            </ul>
+        </nav>
+        <div class="contenedor">
+            <div class="nosotros">
+                <h2>nosotros</h2>
+            </div>
+        
+            <div class="sub">
+                <h3><strong>¿Quienes somos?</strong></h3>
+            </div>
+            <div class="lorem">
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ullam rerum, illum provident totam veniam voluptatum tempore ratione dignissimos maiores est hic. Porro molestias ea numquam ratione, cupiditate eaque odio at nostrum mollitia quam doloremque nisi iste qui ut, sed saepe tenetur, ducimus sequi. Perspiciatis obcaecati dolorem quibusdam numquam deserunt nesciunt eligendi veniam, delectus commodi laborum. Esse ea officia, excepturi nesciunt delectus et, molestiae praesentium ab eos amet commodi saepe. Ducimus dolorem dicta unde quo, mollitia officia distinctio suscipit debitis officiis assumenda quas recusandae nam vel sequi nostrum pariatur, reprehenderit similique reiciendis cumque! Sint deserunt accusantium commodi accusamus et molestiae atque.<br>
+                Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eveniet voluptates provident, perferendis libero ducimus autem, iusto, harum totam asperiores maxime sed qui mollitia consequatur. Ducimus voluptatibus amet, quia fugiat quibusdam quis unde quos hic. Incidunt nulla voluptatibus quam officia, laboriosam iure ducimus magnam facilis qui repudiandae quas neque saepe beatae rerum, eos aut, facere assumenda libero distinctio repellendus expedita? Quo fuga numquam repellendus nobis eligendi illo error tenetur laborum corrupti saepe, hic, facere earum magni quaerat sed totam fugit delectus? Reiciendis laborum, quasi molestiae temporibus quo id earum nesciunt. Nam veritatis inventore eligendi aperiam dolorum aliquam nobis voluptas non molestiae.</p>
+            </div>
+            <div class="img">
+                <img src="img/oficina.jpg" alt="oficina" height="100%" width="100%">
+            </div>
+            <div class="img2">
+                <img src="img/oficina2.jpeg" alt="oficina2" height="100%" width="100%">
+            </div>
+            <div class="pista">
+                <img src="img/pista.jpg" alt="pista" height="100%" width="100%">
+            </div>
+            <div class="copy">
+                <h2>Copyright 2024 - todos los derechos reservados</h2>
+            </div>
+        </div>
+                  <ul class="redes">
+                <li><a href="https://x.com/fifty_coffees"><img src="img/gorjeo.png" alt=""></a></li>
+                <li><a href="https://web.facebook.com/lindsay.ratowsky"><img src="img/facebook.png" alt=""></a></li>
+                <li><a href="https://www.instagram.com/fifty_coffees/"><img src="img/instagram.png" alt=""></a></li>
+                <li><a href="https://www.tiktok.com/@fiftysixcoffee_eatery?is_from_webapp=1&sender_device=pc"><img src="img/tik-tok.png" alt=""></a></li>
+            </ul>
+            
+        </div>
+
+
+    </div>
+
+    
+</body>
+</html>
+        
